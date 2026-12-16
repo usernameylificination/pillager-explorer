@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pillager_explorer",
+  "version": "${version}",
+  "name": "Pillager Explorer",
+  "description": "Abandoned explorer camps, zombie-vs-Illager behavior, and armed Vindicators.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.pillagerexplorer.PillagerExplorer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
